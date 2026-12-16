@@ -26,7 +26,7 @@ Additionally all other screens of the platform can be viewed in /Screenshots
 4. **Process:** The job enters the transcription workflow.
 5. **Present:** The interface shows the job in progress and presents its completed state.
 
-See [Architecture and data flow](docs/architecture.md) for a diagram and explanation of component boundaries.
+See [Architecture and data flow](Docs/architecture.md) for a diagram and explanation of component boundaries.
 
 ## Engineering themes
 
@@ -51,7 +51,7 @@ The descriptions explain the system, not an individual contribution claim. Any r
 
 ## Further reading
 
-- [Architecture and data flow](docs/architecture.md)
-- [Technical overview](docs/technical-overview.md)
+- [Architecture and data flow](Docs/architecture.md)
+- [Technical overview](Docs/technical-overview.md)
 
 No performance, accuracy, scale, or reliability metrics are claimed because none are included in this showcase.
