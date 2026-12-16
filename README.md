@@ -16,7 +16,7 @@ The key engineering challenge is not just converting audio to text. It is connec
 |---|---|
 | ![In-progress transcription job](Screenshots/MeetProcess.jpeg) | ![Completed transcription job](Screenshots/Records.jpeg) |
 
-Additionally all other screens of the platform can be viewed in /Screenshots
+Additionally all other screens of the platform can be viewed in ![Screenshot folder](/Screenshots)
 
 ## High-level workflow
 
