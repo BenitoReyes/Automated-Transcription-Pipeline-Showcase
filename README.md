@@ -1,6 +1,6 @@
 # Legislative Meeting Transcription Workflow
 
-A portfolio case study about discovering legislative meeting recordings, starting transcription jobs, and presenting job progress and results.
+A showcase with the purpose of describing the most recent addition to my project portfolio about discovering legislative meeting recordings, starting transcription jobs, and presenting job progress and results.
 
 The workflow described here connects a scraper for Legistar with video retrieval and a transcription-job experience. The accompanying screenshots show the interface for in-progress and completed jobs.
 
